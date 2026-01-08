@@ -1,0 +1,23 @@
+{
+  "name": "Aurelius",
+  "description": "Google Photos management service with AI duplicate detection and compression",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "author": {
+    "name": "Development Team",
+    "url": "https://github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/aurelius"
+  },
+  "keywords": [
+    "google-photos",
+    "duplicate-detection",
+    "image-compression",
+    "ai",
+    "machine-learning",
+    "image-analysis"
+  ]
+}
